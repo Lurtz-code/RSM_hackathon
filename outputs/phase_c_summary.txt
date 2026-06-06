@@ -1,0 +1,31 @@
+RSM Simulation — Phase C Final Hackathon Demo
+Config directory: config
+Sample rate: 20000000.0 Hz
+Observation duration: 0.005 s
+Samples: 100000
+Carrier frequency: 5800000000.0 Hz
+Bandwidth: 10000000.0 Hz
+Waveform dtype: complex128
+Trajectory waypoints: 3
+Trajectory positions shape: (100000, 3)
+Antennas shape: (4, 3)
+Array centroid: [0.00, 0.00, 0.01]
+Received clean shape: (4, 100000)
+Received noisy shape: (4, 100000)
+Min range to centroid: 170.00 m
+Max range to centroid: 197.23 m
+Azimuth range: 56.31 deg to 123.69 deg
+Elevation range: 23.93 deg to 28.07 deg
+Min delay: 566.91 ns
+Max delay: 658.10 ns
+Max absolute TDOA: 0.42 ns
+SNR: 25 dB
+ADC bits: 12
+Output: outputs/transmitted_waveform.npy
+Output: outputs/sample_times_s.npy
+Output: outputs/trajectory_positions.npy
+Output: outputs/antennas_xyz.npy
+Output: outputs/received_clean.npy
+Output: outputs/received_noisy.npy
+Output: outputs/final_ground_truth.npz
+Summary: outputs/phase_c_summary.txt

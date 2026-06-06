@@ -1,0 +1,9 @@
+# Drohnen-Trajektorie für Phase B Demo
+# Format: Zeit-Sekunden, X-Ost (Meter), Y-Nord (Meter), Z-Up (Meter)
+# 
+# Beispiel: Gerader Vorbeiflug bei 80m Höhe
+
+waypoints:
+  - [0.0, -100.0, 150.0, 80.0]
+  - [0.0025, 0.0, 150.0, 80.0]
+  - [0.005, 100.0, 150.0, 80.0]

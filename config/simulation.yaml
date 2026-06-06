@@ -1,0 +1,4 @@
+observation_duration_s: 0.005
+sample_rate_hz: 20000000
+random_seed: 42
+output_dir: outputs

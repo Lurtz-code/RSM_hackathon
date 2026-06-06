@@ -1,0 +1,10 @@
+# 4-Antennen-Array für Phase B Demo
+# Format: X-Ost (Meter), Y-Nord (Meter), Z-Up (Meter)
+#
+# Beispiel: Kleines nicht-planares Array mit einer erhöhten Antenne
+
+antennas:
+  - [0.05, 0.05, 0.00]
+  - [-0.05, 0.05, 0.00]
+  - [-0.05, -0.05, 0.00]
+  - [0.05, -0.05, 0.04]

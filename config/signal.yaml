@@ -1,0 +1,4 @@
+carrier_frequency_hz: 5800000000
+bandwidth_hz: 10000000
+chirp_duration_s: 0.0001
+eirp_dbm: 26.7

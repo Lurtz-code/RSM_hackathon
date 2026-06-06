@@ -1,0 +1,7 @@
+# Receiver-Konfiguration für Phase C Hackathon-Demo
+
+snr_db: 25          # Ziel-SNR in dB (>=0)
+adc_bits: 12         # ADC-Bit-Tiefe (2–24)
+enable_noise: true   # AWGN-Rauschen an/aus
+enable_adc: true     # ADC-Quantisierung an/aus
+reference_antenna_index: 0  # Referenzantenne für TDOA (0–3)
